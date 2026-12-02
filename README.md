@@ -122,23 +122,3 @@ Isi Test Suite Collection:
 Kalau test case DDT dijalankan di suite biasa (Functional / Regression / Smoke), test case itu memakai nilai default dari tab Variables-nya.
 Data kartu di TC009 adalah kartu dummy (4111 1111 1111 1111). Web ini hanya simulasi, tidak ada pembayaran sungguhan.
 
-## 6. Ide alur video
-
-1. Tunjukkan web dan 6 fitur yang dites.
-2. Jelaskan struktur project, Profiles (config saja), dan variabel lokal di tab Variables test case.
-3. Tunjukkan If Else dan Switch Case di Script mode.
-4. Tunjukkan Data Files Excel dan Data Binding di suite `TS_DDT_*`.
-5. Jalankan `Collection/TSC_Regression_Run`.
-6. Buka Reports dan jelaskan hasil pass/fail.
-
-## 7. Upload ke GitHub
-
-```bash
-cd AutomationExercise_Katalon
-git init
-git add .
-git commit -m "Katalon automation Tema 3 & 4 - automationexercise.com"
-git branch -M main
-git remote add origin https://github.com/<username>/<nama-repo>.git
-git push -u origin main
-```
