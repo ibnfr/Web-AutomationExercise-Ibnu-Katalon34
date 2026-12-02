@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>txt_login_title</name>
+   <tag></tag>
+   <elementGuidId>57d9a22c-ec4a-4ff2-938a-0efa734ed402</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@class='login-form']/h2</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//div[@class='login-form']/h2</value>
+      <webElementGuid>1451993b-a07d-4362-a871-e8d4b15f7598</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>View Cart: tambah 2 produk, verifikasi keduanya ada di cart, hapus 1 produk, verifikasi sisa 1 produk.</description>
+   <name>TC008_View_Cart_Remove_Product</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>8364b124-5ee9-42c2-b848-f239512dc76d</testCaseGuid>
+   <variable>
+      <defaultValue>'1'</defaultValue>
+      <description></description>
+      <id>65fc5d82-ab2b-43fb-b757-ca76106cbc60</id>
+      <masked>false</masked>
+      <name>firstProductId</name>
+   </variable>
+   <variable>
+      <defaultValue>'Blue Top'</defaultValue>
+      <description></description>
+      <id>66868fd7-100f-4ff4-ab18-7c607d52c16d</id>
+      <masked>false</masked>
+      <name>firstProductName</name>
+   </variable>
+   <variable>
+      <defaultValue>'2'</defaultValue>
+      <description></description>
+      <id>454891d7-f951-4574-9ddd-cec09a01c924</id>
+      <masked>false</masked>
+      <name>secondProductId</name>
+   </variable>
+   <variable>
+      <defaultValue>'Men Tshirt'</defaultValue>
+      <description></description>
+      <id>3a8d73cc-acae-4f41-ba06-4537f88924c6</id>
+      <masked>false</masked>
+      <name>secondProductName</name>
+   </variable>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Buka View Cart dan hapus semua produk yang masih ada di cart (untuk akun yang login).</description>
+   <name>Clear_Cart</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>d3ecbcd0-fb12-4eeb-b3f7-05ce0585321c</testCaseGuid>
+</TestCaseEntity>

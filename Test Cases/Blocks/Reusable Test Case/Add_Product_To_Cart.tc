@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Buka detail produk berdasarkan productId, isi quantity, klik Add to cart, verifikasi modal Added!.</description>
+   <name>Add_Product_To_Cart</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>7c20bb26-0e65-461a-9203-40ac8ecd3e14</testCaseGuid>
+   <variable>
+      <defaultValue>'1'</defaultValue>
+      <description></description>
+      <id>8e3159e2-472b-4ddb-872b-f52fd39fa437</id>
+      <masked>false</masked>
+      <name>productId</name>
+   </variable>
+   <variable>
+      <defaultValue>'1'</defaultValue>
+      <description></description>
+      <id>c4df64ff-866e-4ddc-9c12-6433e95eeb4e</id>
+      <masked>false</masked>
+      <name>quantity</name>
+   </variable>
+</TestCaseEntity>

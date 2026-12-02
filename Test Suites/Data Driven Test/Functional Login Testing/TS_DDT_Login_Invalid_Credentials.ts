@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestSuiteEntity>
+   <description>DDT: login negatif dengan 5 data (loginInvalidData).</description>
+   <name>TS_DDT_Login_Invalid_Credentials</name>
+   <tag></tag>
+   <isRerun>false</isRerun>
+   <mailRecipient></mailRecipient>
+   <numberOfRerun>0</numberOfRerun>
+   <pageLoadTimeout>30</pageLoadTimeout>
+   <pageLoadTimeoutDefault>true</pageLoadTimeoutDefault>
+   <rerunFailedTestCasesOnly>false</rerunFailedTestCasesOnly>
+   <rerunImmediately>false</rerunImmediately>
+   <testSuiteGuid>615e46f8-e36d-481c-9ba1-ea5201903b46</testSuiteGuid>
+   <testCaseLink>
+      <guid>c88c6c67-b36a-4a2b-b6be-5495790a10c9</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <testCaseId>Test Cases/Blocks/Negative Test Case/TC004_Login_Invalid_Credentials</testCaseId>
+      <testDataLink>
+         <combinationType>ONE</combinationType>
+         <id>7a98db85-1ff3-49e3-97f3-f7750bd98cc0</id>
+         <iterationEntity>
+            <iterationType>ALL</iterationType>
+            <value></value>
+         </iterationEntity>
+         <testDataId>Data Files/Test Data/loginInvalidData</testDataId>
+      </testDataLink>
+      <variableLink>
+         <testDataLinkId>7a98db85-1ff3-49e3-97f3-f7750bd98cc0</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>scenario</value>
+         <variableId>35169219-f5c9-4b34-8e3b-00d52df93582</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>7a98db85-1ff3-49e3-97f3-f7750bd98cc0</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>email</value>
+         <variableId>f6f20670-94e9-4974-a293-7a0c5236d77c</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>7a98db85-1ff3-49e3-97f3-f7750bd98cc0</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>password</value>
+         <variableId>c734d544-4f9c-42f1-9fbf-fdb84e24aff4</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>7a98db85-1ff3-49e3-97f3-f7750bd98cc0</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>expectedMessage</value>
+         <variableId>390e1491-c160-4eaf-95da-b118de67d016</variableId>
+      </variableLink>
+   </testCaseLink>
+</TestSuiteEntity>

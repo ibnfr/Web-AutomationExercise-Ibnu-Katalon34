@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>select_days</name>
+   <tag></tag>
+   <elementGuidId>6c2ebce8-891f-489f-a4ef-89020fea7765</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//select[@data-qa='days']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//select[@data-qa='days']</value>
+      <webElementGuid>d52f7f3d-7307-40fe-899a-6308ca2b7492</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

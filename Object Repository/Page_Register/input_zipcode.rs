@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>input_zipcode</name>
+   <tag></tag>
+   <elementGuidId>90a09a4d-7c4d-481c-aaad-301bb8fa4026</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//input[@data-qa='zipcode']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//input[@data-qa='zipcode']</value>
+      <webElementGuid>39136637-91d2-4006-bb81-307914f53582</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

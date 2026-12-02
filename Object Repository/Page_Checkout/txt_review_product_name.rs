@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>txt_review_product_name</name>
+   <tag></tag>
+   <elementGuidId>fe0593be-d901-43ab-b590-f20913c27f49</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//tr[@id='product-${productId}']//td[@class='cart_description']//a</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//tr[@id='product-${productId}']//td[@class='cart_description']//a</value>
+      <webElementGuid>bbbe5da6-ef25-4d21-8a9b-0b2d5117cfbc</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>btn_signup</name>
+   <tag></tag>
+   <elementGuidId>38beb70d-694d-446c-8a88-66d1a4592d18</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//button[@data-qa='signup-button']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//button[@data-qa='signup-button']</value>
+      <webElementGuid>f9567cf6-61c6-4bfe-85bf-1c3125088a99</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

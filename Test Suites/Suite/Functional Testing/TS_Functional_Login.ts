@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestSuiteEntity>
+   <description>Fungsional Login (data default test case).</description>
+   <name>TS_Functional_Login</name>
+   <tag></tag>
+   <isRerun>false</isRerun>
+   <mailRecipient></mailRecipient>
+   <numberOfRerun>0</numberOfRerun>
+   <pageLoadTimeout>30</pageLoadTimeout>
+   <pageLoadTimeoutDefault>true</pageLoadTimeoutDefault>
+   <rerunFailedTestCasesOnly>false</rerunFailedTestCasesOnly>
+   <rerunImmediately>false</rerunImmediately>
+   <testSuiteGuid>e8b14df3-8ea9-48b5-98f3-646e45094a07</testSuiteGuid>
+   <testCaseLink>
+      <guid>b981c7cf-2047-4c54-ad59-38a8ac5aa50a</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <testCaseId>Test Cases/Blocks/Positive Test Case/TC003_Login_Valid_Credentials</testCaseId>
+      <variableLink>
+         <testDataLinkId></testDataLinkId>
+         <type>DEFAULT</type>
+         <value></value>
+         <variableId>dd518ab2-9f75-42fb-9430-a5c1afb6ee71</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId></testDataLinkId>
+         <type>DEFAULT</type>
+         <value></value>
+         <variableId>37a904f5-b533-4815-b6d6-fb0f4b98847a</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId></testDataLinkId>
+         <type>DEFAULT</type>
+         <value></value>
+         <variableId>514bf2a0-daf4-4444-b23f-02c6edd84fea</variableId>
+      </variableLink>
+   </testCaseLink>
+   <testCaseLink>
+      <guid>63782f5f-4e8a-45bb-859b-f1889ab5e369</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <testCaseId>Test Cases/Blocks/Negative Test Case/TC004_Login_Invalid_Credentials</testCaseId>
+      <variableLink>
+         <testDataLinkId></testDataLinkId>
+         <type>DEFAULT</type>
+         <value></value>
+         <variableId>35169219-f5c9-4b34-8e3b-00d52df93582</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId></testDataLinkId>
+         <type>DEFAULT</type>
+         <value></value>
+         <variableId>f6f20670-94e9-4974-a293-7a0c5236d77c</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId></testDataLinkId>
+         <type>DEFAULT</type>
+         <value></value>
+         <variableId>c734d544-4f9c-42f1-9fbf-fdb84e24aff4</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId></testDataLinkId>
+         <type>DEFAULT</type>
+         <value></value>
+         <variableId>390e1491-c160-4eaf-95da-b118de67d016</variableId>
+      </variableLink>
+   </testCaseLink>
+</TestSuiteEntity>

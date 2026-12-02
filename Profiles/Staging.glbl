@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalVariableEntities>
+   <description>Konfigurasi environment Staging. Data test TIDAK disimpan di sini, tapi di variabel lokal tiap test case.</description>
+   <name>Staging</name>
+   <tag></tag>
+   <defaultProfile>false</defaultProfile>
+   <GlobalVariableEntity>
+      <description>URL aplikasi yang diuji (Staging)</description>
+      <initValue>'https://www.automationexercise.com/'</initValue>
+      <name>baseUrl</name>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description>Nama environment aktif, dicetak di log</description>
+      <initValue>'Staging'</initValue>
+      <name>environment</name>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description>Timeout default (detik) untuk wait / verify element</description>
+      <initValue>10</initValue>
+      <name>timeout</name>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description>Timeout pendek (detik) untuk elemen opsional, misal popup</description>
+      <initValue>3</initValue>
+      <name>shortTimeout</name>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description>Folder screenshot (relatif ke folder project)</description>
+      <initValue>'Screenshots/Staging/'</initValue>
+      <name>screenshotFolder</name>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description>true = ambil screenshot di checkpoint penting</description>
+      <initValue>false</initValue>
+      <name>takeScreenshot</name>
+   </GlobalVariableEntity>
+</GlobalVariableEntities>

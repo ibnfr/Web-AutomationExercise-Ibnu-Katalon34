@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestSuiteEntity>
+   <description>DDT: add to cart 3 produk dengan quantity berbeda (productData).</description>
+   <name>TS_DDT_Add_To_Cart_MultiData</name>
+   <tag></tag>
+   <isRerun>false</isRerun>
+   <mailRecipient></mailRecipient>
+   <numberOfRerun>0</numberOfRerun>
+   <pageLoadTimeout>30</pageLoadTimeout>
+   <pageLoadTimeoutDefault>true</pageLoadTimeoutDefault>
+   <rerunFailedTestCasesOnly>false</rerunFailedTestCasesOnly>
+   <rerunImmediately>false</rerunImmediately>
+   <testSuiteGuid>dbdfda7a-5503-4fde-9732-ba77a3c539bd</testSuiteGuid>
+   <testCaseLink>
+      <guid>9d01b3a5-b8d4-4a22-935a-5cff03227899</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <testCaseId>Test Cases/Blocks/Positive Test Case/TC007_Add_To_Cart</testCaseId>
+      <testDataLink>
+         <combinationType>ONE</combinationType>
+         <id>a4ea1bd3-d588-4c9b-8c14-814b831042c2</id>
+         <iterationEntity>
+            <iterationType>ALL</iterationType>
+            <value></value>
+         </iterationEntity>
+         <testDataId>Data Files/Test Data/productData</testDataId>
+      </testDataLink>
+      <variableLink>
+         <testDataLinkId>a4ea1bd3-d588-4c9b-8c14-814b831042c2</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>productId</value>
+         <variableId>672b1543-7ccf-4fe7-80e7-e07e35b4f9b0</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>a4ea1bd3-d588-4c9b-8c14-814b831042c2</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>productName</value>
+         <variableId>9afeaa20-5d4a-420b-b9b9-ecf411c569be</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>a4ea1bd3-d588-4c9b-8c14-814b831042c2</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>price</value>
+         <variableId>68e3df06-a5e8-48a1-9ea4-5bee991ff5e5</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>a4ea1bd3-d588-4c9b-8c14-814b831042c2</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>quantity</value>
+         <variableId>cdda076e-e676-4592-b8e8-30de78514e4c</variableId>
+      </variableLink>
+   </testCaseLink>
+</TestSuiteEntity>

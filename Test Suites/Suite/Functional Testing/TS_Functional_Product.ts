@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestSuiteEntity>
+   <description>Fungsional View Product.</description>
+   <name>TS_Functional_Product</name>
+   <tag></tag>
+   <isRerun>false</isRerun>
+   <mailRecipient></mailRecipient>
+   <numberOfRerun>0</numberOfRerun>
+   <pageLoadTimeout>30</pageLoadTimeout>
+   <pageLoadTimeoutDefault>true</pageLoadTimeoutDefault>
+   <rerunFailedTestCasesOnly>false</rerunFailedTestCasesOnly>
+   <rerunImmediately>false</rerunImmediately>
+   <testSuiteGuid>f6b327c4-9a58-45ec-873b-5afe2b99fdd1</testSuiteGuid>
+   <testCaseLink>
+      <guid>d2d16405-105b-46f8-8e46-5bf57981b050</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <testCaseId>Test Cases/Blocks/Positive Test Case/TC005_View_Product_Detail</testCaseId>
+      <variableLink>
+         <testDataLinkId></testDataLinkId>
+         <type>DEFAULT</type>
+         <value></value>
+         <variableId>6251e251-362e-4cf0-9a07-9fe9fb2379b5</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId></testDataLinkId>
+         <type>DEFAULT</type>
+         <value></value>
+         <variableId>8015d1fb-a452-4a31-8e61-fe6eb69029b0</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId></testDataLinkId>
+         <type>DEFAULT</type>
+         <value></value>
+         <variableId>ee6cf5c4-44c4-4bf6-ac08-af84b4f01afc</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId></testDataLinkId>
+         <type>DEFAULT</type>
+         <value></value>
+         <variableId>4ee3617d-7cef-49ac-9b36-8cf6290ffc34</variableId>
+      </variableLink>
+   </testCaseLink>
+   <testCaseLink>
+      <guid>31904a08-3827-42e7-a1e9-e18e80cfeb47</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <testCaseId>Test Cases/Blocks/Negative Test Case/TC006_Search_Product_Not_Found</testCaseId>
+      <variableLink>
+         <testDataLinkId></testDataLinkId>
+         <type>DEFAULT</type>
+         <value></value>
+         <variableId>8e009cac-d926-4aaa-be0e-ad37d2e08cb4</variableId>
+      </variableLink>
+   </testCaseLink>
+</TestSuiteEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Buka browser, buka GlobalVariable.baseUrl, maximize, tutup popup consent bila muncul.</description>
+   <name>Open_Browser</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>aecd5c8e-9c2b-4295-8a06-6a0f447f1ef6</testCaseGuid>
+</TestCaseEntity>

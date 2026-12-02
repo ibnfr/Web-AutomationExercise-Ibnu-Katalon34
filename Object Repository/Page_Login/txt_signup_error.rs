@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>txt_signup_error</name>
+   <tag></tag>
+   <elementGuidId>dfafb5b8-9dbe-49d1-ba15-65f57432f2d1</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@class='signup-form']//p</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//div[@class='signup-form']//p</value>
+      <webElementGuid>b10e7c42-dce3-47cf-a32f-876a0e5747f0</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

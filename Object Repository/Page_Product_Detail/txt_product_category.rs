@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>txt_product_category</name>
+   <tag></tag>
+   <elementGuidId>6394c0f8-de73-40c3-863f-1a2d425473c9</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@class='product-information']/p[contains(.,'Category')]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//div[@class='product-information']/p[contains(.,'Category')]</value>
+      <webElementGuid>14d804f2-8a0d-4390-9169-1edb492b0957</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

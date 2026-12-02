@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>txt_account_deleted</name>
+   <tag></tag>
+   <elementGuidId>3c66ffe2-6910-447f-ab62-16a379e83c66</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//h2[@data-qa='account-deleted']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//h2[@data-qa='account-deleted']</value>
+      <webElementGuid>5549da9a-1c7b-4050-8e3d-481a25b33bf2</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>link_view_product</name>
+   <tag></tag>
+   <elementGuidId>b89a1f5f-12c9-4bc6-bfc7-8f9d81a0c2ec</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//a[@href='/product_details/${productId}']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//a[@href='/product_details/${productId}']</value>
+      <webElementGuid>9d8258b2-0278-4e33-9596-a26bfd40afd7</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

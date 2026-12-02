@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>txt_signup_title</name>
+   <tag></tag>
+   <elementGuidId>e57c266e-7b9e-465c-8e1e-65de932e5e35</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@class='signup-form']/h2</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//div[@class='signup-form']/h2</value>
+      <webElementGuid>d1be0aa9-a1dd-48ea-9267-788252e01867</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

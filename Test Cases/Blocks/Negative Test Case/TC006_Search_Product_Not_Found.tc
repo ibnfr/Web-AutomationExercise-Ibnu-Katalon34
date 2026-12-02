@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Cari produk yang tidak ada, verifikasi hasil pencarian kosong.</description>
+   <name>TC006_Search_Product_Not_Found</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>5a296642-ffef-4fdd-8fc9-52249a5ded2f</testCaseGuid>
+   <variable>
+      <defaultValue>'produkTidakAda123'</defaultValue>
+      <description></description>
+      <id>8e009cac-d926-4aaa-be0e-ad37d2e08cb4</id>
+      <masked>false</masked>
+      <name>keyword</name>
+   </variable>
+</TestCaseEntity>

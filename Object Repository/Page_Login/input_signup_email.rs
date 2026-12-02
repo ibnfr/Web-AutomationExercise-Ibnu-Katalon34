@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>input_signup_email</name>
+   <tag></tag>
+   <elementGuidId>2ab8ca83-e3bf-4998-8e42-34a41fccf98e</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//input[@data-qa='signup-email']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//input[@data-qa='signup-email']</value>
+      <webElementGuid>1c713851-580b-4f6c-ab13-b81bf958e0b7</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

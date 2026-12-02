@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>txt_login_error</name>
+   <tag></tag>
+   <elementGuidId>33682aad-df33-4e3f-a2a9-071517b4cd91</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@class='login-form']//p</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//div[@class='login-form']//p</value>
+      <webElementGuid>1acb28b2-b5bb-492b-b1e9-62704e145c1d</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

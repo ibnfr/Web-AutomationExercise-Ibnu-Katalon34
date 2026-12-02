@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Tutup browser.</description>
+   <name>Close_Browser</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f1f0d42d-853e-4ed9-b570-eb1684604829</testCaseGuid>
+</TestCaseEntity>

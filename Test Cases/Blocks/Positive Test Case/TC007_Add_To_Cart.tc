@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Add to Cart (DDT): tambah produk dengan quantity tertentu, buka View Cart, verifikasi nama, harga, quantity, dan total.</description>
+   <name>TC007_Add_To_Cart</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>40c44ede-2fb8-44a9-95b8-548843f3c6e5</testCaseGuid>
+   <variable>
+      <defaultValue>'1'</defaultValue>
+      <description></description>
+      <id>672b1543-7ccf-4fe7-80e7-e07e35b4f9b0</id>
+      <masked>false</masked>
+      <name>productId</name>
+   </variable>
+   <variable>
+      <defaultValue>'Blue Top'</defaultValue>
+      <description></description>
+      <id>9afeaa20-5d4a-420b-b9b9-ecf411c569be</id>
+      <masked>false</masked>
+      <name>productName</name>
+   </variable>
+   <variable>
+      <defaultValue>'Rs. 500'</defaultValue>
+      <description></description>
+      <id>68e3df06-a5e8-48a1-9ea4-5bee991ff5e5</id>
+      <masked>false</masked>
+      <name>price</name>
+   </variable>
+   <variable>
+      <defaultValue>'1'</defaultValue>
+      <description></description>
+      <id>cdda076e-e676-4592-b8e8-30de78514e4c</id>
+      <masked>false</masked>
+      <name>quantity</name>
+   </variable>
+</TestCaseEntity>

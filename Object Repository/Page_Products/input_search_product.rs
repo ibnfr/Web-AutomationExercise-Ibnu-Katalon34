@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>input_search_product</name>
+   <tag></tag>
+   <elementGuidId>14ce2f24-b6b4-4e43-afcf-17950ee24db7</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//input[@id='search_product']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//input[@id='search_product']</value>
+      <webElementGuid>c300e78e-7054-44b0-80e4-a9f46a43ab45</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

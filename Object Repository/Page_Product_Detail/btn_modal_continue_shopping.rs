@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>btn_modal_continue_shopping</name>
+   <tag></tag>
+   <elementGuidId>078b585e-657e-4cc1-b21e-caeaf0bc6df1</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='cartModal']//button[contains(@class,'close-modal')]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//div[@id='cartModal']//button[contains(@class,'close-modal')]</value>
+      <webElementGuid>5a68b1af-2fc3-488c-b936-0ab6fcb17dc8</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

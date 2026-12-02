@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>link_delete_account</name>
+   <tag></tag>
+   <elementGuidId>67fe0c50-d5ed-48f2-a6da-ceed7ecf82be</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//a[@href='/delete_account']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//a[@href='/delete_account']</value>
+      <webElementGuid>f665160f-c26e-4ba7-922c-3942434d1b88</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

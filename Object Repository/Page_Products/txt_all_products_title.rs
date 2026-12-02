@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>txt_all_products_title</name>
+   <tag></tag>
+   <elementGuidId>ef217952-f7ba-4e85-bde3-b1db523b4a1c</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@class='features_items']/h2</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//div[@class='features_items']/h2</value>
+      <webElementGuid>586e57b4-d56c-4bda-a13d-3722f849a50e</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

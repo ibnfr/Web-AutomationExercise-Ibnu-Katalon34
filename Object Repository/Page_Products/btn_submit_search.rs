@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>btn_submit_search</name>
+   <tag></tag>
+   <elementGuidId>e1a3ed60-87da-4a8a-852a-d5cda65d1911</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//button[@id='submit_search']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//button[@id='submit_search']</value>
+      <webElementGuid>7837ae83-235a-429d-b807-3a5311928b37</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

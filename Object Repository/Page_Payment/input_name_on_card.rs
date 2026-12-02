@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>input_name_on_card</name>
+   <tag></tag>
+   <elementGuidId>d19f6b71-5842-410e-8cc3-dd86b5fc7401</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//input[@data-qa='name-on-card']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//input[@data-qa='name-on-card']</value>
+      <webElementGuid>e4e6ce5f-1233-40d1-a17b-ae04232ed7e2</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

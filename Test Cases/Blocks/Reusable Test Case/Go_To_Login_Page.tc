@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Buka halaman Signup / Login.</description>
+   <name>Go_To_Login_Page</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>c5ffc8e4-b09e-4d3d-8cb4-68f83adfdf32</testCaseGuid>
+</TestCaseEntity>

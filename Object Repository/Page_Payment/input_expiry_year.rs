@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>input_expiry_year</name>
+   <tag></tag>
+   <elementGuidId>51a479b6-bf90-45bb-9c5e-3052d89d237e</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//input[@data-qa='expiry-year']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//input[@data-qa='expiry-year']</value>
+      <webElementGuid>5e4627ca-4698-4359-ae97-c53f92e2e4eb</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

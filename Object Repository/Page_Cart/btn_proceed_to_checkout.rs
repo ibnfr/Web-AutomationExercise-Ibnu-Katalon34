@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>btn_proceed_to_checkout</name>
+   <tag></tag>
+   <elementGuidId>2b61da7e-9d2c-4c05-bf9d-4b635349490b</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//a[contains(@class,'check_out')]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//a[contains(@class,'check_out')]</value>
+      <webElementGuid>2afedcc3-5de1-43ee-a6ad-0e7048419542</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>btn_create_account</name>
+   <tag></tag>
+   <elementGuidId>5fa3494c-fb6b-4894-b7fb-4e066f28dc51</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//button[@data-qa='create-account']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//button[@data-qa='create-account']</value>
+      <webElementGuid>8c77d982-548f-4caa-90bc-5af9ad3c1491</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

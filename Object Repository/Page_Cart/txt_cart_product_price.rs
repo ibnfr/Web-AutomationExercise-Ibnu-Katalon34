@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>txt_cart_product_price</name>
+   <tag></tag>
+   <elementGuidId>c79c7adb-26bf-45b2-9009-f31e83cc59d6</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//tr[@id='product-${productId}']//td[@class='cart_price']/p</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//tr[@id='product-${productId}']//td[@class='cart_price']/p</value>
+      <webElementGuid>2a98771f-5956-49b9-a39d-0c47480d53b5</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Checkout tanpa login: tambah produk, Proceed To Checkout, verifikasi muncul pesan wajib Register / Login.</description>
+   <name>TC010_Checkout_Without_Login</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>d2ecc4c2-a111-4522-9615-cec1fdcff541</testCaseGuid>
+   <variable>
+      <defaultValue>'1'</defaultValue>
+      <description></description>
+      <id>257cc3b3-4441-4515-805a-c3a4512817fa</id>
+      <masked>false</masked>
+      <name>productId</name>
+   </variable>
+</TestCaseEntity>

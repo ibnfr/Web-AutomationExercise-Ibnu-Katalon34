@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>txt_account_created</name>
+   <tag></tag>
+   <elementGuidId>35cb340d-f1af-461d-8dde-eb8ad908b470</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//h2[@data-qa='account-created']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//h2[@data-qa='account-created']</value>
+      <webElementGuid>5016890b-67d1-428a-bf69-c522dff1cdb4</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

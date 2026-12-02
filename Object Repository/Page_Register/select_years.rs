@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>select_years</name>
+   <tag></tag>
+   <elementGuidId>a55ffb52-0fcd-41bb-95cc-679ffc8fc8de</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//select[@data-qa='years']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//select[@data-qa='years']</value>
+      <webElementGuid>04a38d46-d69c-4aa6-97ec-34a3c7a49ea6</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

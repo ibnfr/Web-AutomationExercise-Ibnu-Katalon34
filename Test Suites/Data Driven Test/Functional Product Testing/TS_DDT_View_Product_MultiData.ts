@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestSuiteEntity>
+   <description>DDT: view product detail untuk 3 produk (productData).</description>
+   <name>TS_DDT_View_Product_MultiData</name>
+   <tag></tag>
+   <isRerun>false</isRerun>
+   <mailRecipient></mailRecipient>
+   <numberOfRerun>0</numberOfRerun>
+   <pageLoadTimeout>30</pageLoadTimeout>
+   <pageLoadTimeoutDefault>true</pageLoadTimeoutDefault>
+   <rerunFailedTestCasesOnly>false</rerunFailedTestCasesOnly>
+   <rerunImmediately>false</rerunImmediately>
+   <testSuiteGuid>17944483-e317-4b9c-a2bb-bbd619e4a27f</testSuiteGuid>
+   <testCaseLink>
+      <guid>bc1b5738-e779-4059-8698-c82187a35727</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <testCaseId>Test Cases/Blocks/Positive Test Case/TC005_View_Product_Detail</testCaseId>
+      <testDataLink>
+         <combinationType>ONE</combinationType>
+         <id>61c1afd8-6227-4ebe-bf85-88f150571683</id>
+         <iterationEntity>
+            <iterationType>ALL</iterationType>
+            <value></value>
+         </iterationEntity>
+         <testDataId>Data Files/Test Data/productData</testDataId>
+      </testDataLink>
+      <variableLink>
+         <testDataLinkId>61c1afd8-6227-4ebe-bf85-88f150571683</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>productId</value>
+         <variableId>6251e251-362e-4cf0-9a07-9fe9fb2379b5</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>61c1afd8-6227-4ebe-bf85-88f150571683</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>productName</value>
+         <variableId>8015d1fb-a452-4a31-8e61-fe6eb69029b0</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>61c1afd8-6227-4ebe-bf85-88f150571683</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>price</value>
+         <variableId>ee6cf5c4-44c4-4bf6-ac08-af84b4f01afc</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>61c1afd8-6227-4ebe-bf85-88f150571683</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>category</value>
+         <variableId>4ee3617d-7cef-49ac-9b36-8cf6290ffc34</variableId>
+      </variableLink>
+   </testCaseLink>
+</TestSuiteEntity>

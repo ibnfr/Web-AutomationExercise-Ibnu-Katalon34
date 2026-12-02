@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>txt_cart_empty</name>
+   <tag></tag>
+   <elementGuidId>0e7be067-fc4d-4f51-a5b8-775b306f1b94</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//span[@id='empty_cart']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//span[@id='empty_cart']</value>
+      <webElementGuid>bc61b14e-3a89-483a-bf08-a483be49fb97</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

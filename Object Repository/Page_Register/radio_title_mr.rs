@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>radio_title_mr</name>
+   <tag></tag>
+   <elementGuidId>3424a4e2-a80a-4275-bd5a-f29989260bb6</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//input[@id='id_gender1']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//input[@id='id_gender1']</value>
+      <webElementGuid>47f6f62f-0472-4a32-b6f4-920265754581</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

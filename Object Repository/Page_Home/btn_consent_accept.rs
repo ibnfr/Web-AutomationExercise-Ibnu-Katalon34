@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>btn_consent_accept</name>
+   <tag></tag>
+   <elementGuidId>beb19a2f-0d7f-42ea-b1ce-91b072b5c695</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//button[contains(@class,'fc-cta-consent')]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//button[contains(@class,'fc-cta-consent')]</value>
+      <webElementGuid>dd477f21-229c-4374-94c1-775b907e05e1</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

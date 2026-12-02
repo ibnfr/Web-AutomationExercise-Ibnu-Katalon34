@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>txt_product_availability</name>
+   <tag></tag>
+   <elementGuidId>ffffca57-8f47-4551-9051-493cd1cd14e7</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@class='product-information']/p[contains(.,'Availability')]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//div[@class='product-information']/p[contains(.,'Availability')]</value>
+      <webElementGuid>854bbd1e-abe9-41ec-a2f2-8d13ff494bfa</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

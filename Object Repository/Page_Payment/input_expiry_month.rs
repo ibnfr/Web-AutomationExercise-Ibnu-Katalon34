@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>input_expiry_month</name>
+   <tag></tag>
+   <elementGuidId>3bdf86cd-9bc6-4279-9d65-688edeaf51e9</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//input[@data-qa='expiry-month']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//input[@data-qa='expiry-month']</value>
+      <webElementGuid>fb2b0d54-4d40-442c-a95f-aec2687aa5c1</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

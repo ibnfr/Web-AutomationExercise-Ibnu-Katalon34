@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>txt_delivery_name</name>
+   <tag></tag>
+   <elementGuidId>97c936bb-7809-45a6-94fe-c95bccda95f8</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//ul[@id='address_delivery']/li[contains(@class,'address_firstname')]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//ul[@id='address_delivery']/li[contains(@class,'address_firstname')]</value>
+      <webElementGuid>879b9510-049c-4a0a-bd85-1ce1c083c19d</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

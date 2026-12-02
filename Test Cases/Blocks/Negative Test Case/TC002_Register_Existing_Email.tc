@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Register dengan email yang sudah terdaftar, verifikasi pesan 'Email Address already exist!'.</description>
+   <name>TC002_Register_Existing_Email</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>ed1bccb7-623a-4c54-a3c1-01edafe229bb</testCaseGuid>
+   <variable>
+      <defaultValue>'Tester IFR'</defaultValue>
+      <description></description>
+      <id>c6117762-f11a-4bbc-881b-237d360a7982</id>
+      <masked>false</masked>
+      <name>name</name>
+   </variable>
+   <variable>
+      <defaultValue>'tester0112@yopmail.com'</defaultValue>
+      <description></description>
+      <id>af459870-6bdc-47c6-be2e-7ade671638aa</id>
+      <masked>false</masked>
+      <name>email</name>
+   </variable>
+   <variable>
+      <defaultValue>'Email Address already exist!'</defaultValue>
+      <description></description>
+      <id>e1b46ed3-0421-4347-b5ac-c158fe8c252e</id>
+      <masked>false</masked>
+      <name>expectedMessage</name>
+   </variable>
+</TestCaseEntity>

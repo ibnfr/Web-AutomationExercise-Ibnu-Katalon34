@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>View Product (DDT): buka All Products, klik View Product, verifikasi nama, harga, kategori, availability.</description>
+   <name>TC005_View_Product_Detail</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>b50dcfc5-ee34-4547-be80-4324083d261c</testCaseGuid>
+   <variable>
+      <defaultValue>'1'</defaultValue>
+      <description></description>
+      <id>6251e251-362e-4cf0-9a07-9fe9fb2379b5</id>
+      <masked>false</masked>
+      <name>productId</name>
+   </variable>
+   <variable>
+      <defaultValue>'Blue Top'</defaultValue>
+      <description></description>
+      <id>8015d1fb-a452-4a31-8e61-fe6eb69029b0</id>
+      <masked>false</masked>
+      <name>productName</name>
+   </variable>
+   <variable>
+      <defaultValue>'Rs. 500'</defaultValue>
+      <description></description>
+      <id>ee6cf5c4-44c4-4bf6-ac08-af84b4f01afc</id>
+      <masked>false</masked>
+      <name>price</name>
+   </variable>
+   <variable>
+      <defaultValue>'Women &gt; Tops'</defaultValue>
+      <description></description>
+      <id>4ee3617d-7cef-49ac-9b36-8cf6290ffc34</id>
+      <masked>false</masked>
+      <name>category</name>
+   </variable>
+</TestCaseEntity>

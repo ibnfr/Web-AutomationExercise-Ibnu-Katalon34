@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>btn_delete_any_product</name>
+   <tag></tag>
+   <elementGuidId>523231f0-19ef-488d-995d-41177795bc1f</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>(//a[@class='cart_quantity_delete'])[1]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>(//a[@class='cart_quantity_delete'])[1]</value>
+      <webElementGuid>8e04095c-ffbe-4c95-a468-65ac7acf8dd6</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>select_months</name>
+   <tag></tag>
+   <elementGuidId>ff548eb0-cc5b-4e47-8df2-25a01b7ef2e2</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//select[@data-qa='months']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//select[@data-qa='months']</value>
+      <webElementGuid>25580256-3281-48d9-b5e7-602ffa2b47ad</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

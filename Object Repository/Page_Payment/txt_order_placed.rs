@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>txt_order_placed</name>
+   <tag></tag>
+   <elementGuidId>19bd48d8-4df9-4ad2-9565-bf1a4f678b98</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//h2[@data-qa='order-placed']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//h2[@data-qa='order-placed']</value>
+      <webElementGuid>74846e21-033e-4d1f-8985-09adab190f94</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

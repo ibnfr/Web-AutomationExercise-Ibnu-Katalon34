@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>input_mobile_number</name>
+   <tag></tag>
+   <elementGuidId>9e4ae52b-56ae-4f81-bea5-76a9c3a50956</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//input[@data-qa='mobile_number']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//input[@data-qa='mobile_number']</value>
+      <webElementGuid>73b09169-2f2d-4919-a394-4fa5f8b5037a</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>input_state</name>
+   <tag></tag>
+   <elementGuidId>9c3d503b-33e0-422c-87ab-c2cf378aae0f</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//input[@data-qa='state']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//input[@data-qa='state']</value>
+      <webElementGuid>91dff435-8ada-4efe-99f9-c00dbe798172</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

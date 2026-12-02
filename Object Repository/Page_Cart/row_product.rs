@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>row_product</name>
+   <tag></tag>
+   <elementGuidId>d654fcae-ac21-4111-a524-342e61ee513f</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//tr[@id='product-${productId}']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//tr[@id='product-${productId}']</value>
+      <webElementGuid>a16f8286-2c73-425f-940c-7fa29b07e471</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

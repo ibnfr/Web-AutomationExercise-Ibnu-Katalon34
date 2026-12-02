@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>input_address2</name>
+   <tag></tag>
+   <elementGuidId>f12bf108-1ad4-464b-be53-5655118f2dc4</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//input[@data-qa='address2']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//input[@data-qa='address2']</value>
+      <webElementGuid>4fefbf7d-6166-4381-ba2d-e6a2b9a596fa</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

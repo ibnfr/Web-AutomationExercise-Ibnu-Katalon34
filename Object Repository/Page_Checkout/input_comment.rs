@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>input_comment</name>
+   <tag></tag>
+   <elementGuidId>1364d387-c01f-4a0c-9e49-ad26426a42df</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//textarea[@name='message']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//textarea[@name='message']</value>
+      <webElementGuid>9c57c34c-051f-41af-b6e8-2aba72e9c69d</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>btn_pay_and_confirm</name>
+   <tag></tag>
+   <elementGuidId>4afebac3-6d79-497c-a128-15de1f954414</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//button[@data-qa='pay-button']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//button[@data-qa='pay-button']</value>
+      <webElementGuid>8871f682-f969-42b3-8937-1a4cdcfad543</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

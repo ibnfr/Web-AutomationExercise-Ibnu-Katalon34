@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>input_cvc</name>
+   <tag></tag>
+   <elementGuidId>9ee091a6-dc65-43ed-88a5-01084ac26c58</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//input[@data-qa='cvc']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//input[@data-qa='cvc']</value>
+      <webElementGuid>c3f700b9-e970-4c51-a316-93c713ccaedb</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

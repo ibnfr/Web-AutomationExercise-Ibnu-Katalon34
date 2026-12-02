@@ -1,0 +1,15 @@
+Libs/
+bin/
+Reports/
+.cache/
+.classpath
+.project
+.settings/
+build/
+Screenshots/**/*.png
+*.log
+/bin/
+/Libs/
+/.settings/
+/.classpath
+.svn/

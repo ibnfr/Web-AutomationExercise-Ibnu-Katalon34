@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Klik Logout dan pastikan kembali ke halaman login.</description>
+   <name>Logout</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>9b1812b3-caf4-4795-9839-3aa9b7e0b5e0</testCaseGuid>
+</TestCaseEntity>

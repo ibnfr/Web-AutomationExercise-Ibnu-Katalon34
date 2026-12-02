@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>input_login_email</name>
+   <tag></tag>
+   <elementGuidId>2a53fbdf-bc8d-4c4b-a5fd-e2d8536bcb30</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//input[@data-qa='login-email']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//input[@data-qa='login-email']</value>
+      <webElementGuid>7f7fd71f-9b85-4c00-8555-30d76f89e4e4</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

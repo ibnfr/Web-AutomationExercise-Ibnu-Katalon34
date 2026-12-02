@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>link_logout</name>
+   <tag></tag>
+   <elementGuidId>4ff287f8-5523-42ab-9539-a3856558b205</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//a[@href='/logout']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//a[@href='/logout']</value>
+      <webElementGuid>3b687e9a-152e-4045-b07b-bc6bb5f20594</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>
